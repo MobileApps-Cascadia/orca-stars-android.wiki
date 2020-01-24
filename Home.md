@@ -1,6 +1,6 @@
 "Link to Backlog":https://docs.google.com/document/d/1Y9y6fNGmFmFtMEA6e7Jz_BgAes7946GRrlJj1lMNO_Q/edit?usp=sharing
 
-| Priority | Product Name | Product Description |
+|Priority | Product Name | Product Description |
 |:----:|-----|---------|
 |  1.  | Detail improvements (Powerpoint from last quarter)   | Rounded buttons/image, company logos, fix recycler buttons: https://docs.google.com/presentation/d/1Y3siL2rtmiSgTIzQeUqUTIY1x2ae55ZN3wZkAx9GNXQ/edit?folder=1KBaSiUybx9BrqVlBtmO1K35qlL9w94hM#slide=id.g7ab41be9b3_0_596   |
 | 2. | About Section | Create a section with information about the “Orca Conservancy” and the “OrcaStars program”. |
