@@ -1,4 +1,4 @@
-This prints to-do list.
+This sprints to-do list.
 
 |Priority | Product Name        | Product Description |
 |:-------:|---------------------|---------------------|
