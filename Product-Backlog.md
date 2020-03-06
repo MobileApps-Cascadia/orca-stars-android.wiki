@@ -1,5 +1,3 @@
-[Product Backlog on Google Drive](https://docs.google.com/document/d/1Y9y6fNGmFmFtMEA6e7Jz_BgAes7946GRrlJj1lMNO_Q/edit?usp=sharing)
-
 |Priority | Product Name        | Product Description |
 |:-------:|---------------------|---------------------|
 |    1.   | In-App Database     | Add the in-app database of businesses (use mock data if no data is available). |
