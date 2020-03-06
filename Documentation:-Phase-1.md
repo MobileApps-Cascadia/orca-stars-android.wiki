@@ -13,7 +13,7 @@ Orcas rely on Chinook salmon for their survival. However, many of the salmon sto
 
 ## Issues
 | Issues | Weight | Description |
-|:------:|--------|-------------|
+|:------:|:------:|-------------|
 |1.|10|Many businesses that realize how careless action affects the orcas do not get enough recognition.|
 |2.|9|Unsustainable fishing is depleting the orcas’ available food.|
 |3.|8|Excessive use of single-use plastic is polluting the water.|
