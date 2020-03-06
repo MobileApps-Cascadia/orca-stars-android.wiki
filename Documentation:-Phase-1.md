@@ -11,7 +11,7 @@ The southern resident orcas' survival is in question and far from guaranteed due
 
 Orcas rely on Chinook salmon for their survival. However, many of the salmon stocks this population relies on are also endangered due to dams, overfishing and rising water temperatures that limit the salmon's ability to spawn. Chemicals, contaminants, and stormwater runoff have contributed to making orcas one of the most toxic species in the world. Orcas find food through echolocation. Increased ship traffic has interfered with their ability to hunt. 
 
-## Issue
+## Issues
 | Issues | Weight | Description |
 |:------:|--------|-------------|
 |1.|10|Many businesses that realize how careless action affects the orcas do not get enough recognition.|
