@@ -24,7 +24,7 @@ Orcas rely on Chinook salmon for their survival. However, many of the salmon sto
 1. Locate businesses that are willing to help the orca’s dangers and add them to the OrcaStars community.
 2. Emphasize the requirements of being an OrcaStar member include sourcing only fish from sustainable farms.
 3. Emphasize the requirements also include ending the use of single-use plastic items in favor of recyclable and biodegradable ones.
-4. Create an app that allows anyone to access the locations of OrcaStar business.
+4. Create an app that allows anyone to access the locations of the OrcaStar business.
 5. Add quick access and information to the app about the Orca Conservancy and OrcaStars.
 
 ## Requirements
