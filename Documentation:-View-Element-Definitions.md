@@ -23,8 +23,3 @@ All the visuals and buttons for the Main Menu.
 
 More Menu View:
 Default constructor for the More Categories Menu.
-
-# UML Use Case Diagram
-![UML Use Case Diagram]()
-# UML Class Diagram
-![UML Class Diagram]()
