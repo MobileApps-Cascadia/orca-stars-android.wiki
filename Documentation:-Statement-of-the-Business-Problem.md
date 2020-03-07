@@ -34,5 +34,3 @@ Orcas rely on Chinook salmon for their survival. However, many of the salmon sto
 
 ## Constraints
 1. Eligible businesses must be located around the Puget Sound area.
-
-# [Use Cases](https://drive.google.com/file/d/1m8d56bsEpx_DlK4iN5XlxQsya7A1jz-A/view?usp=sharing)
