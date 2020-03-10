@@ -23,3 +23,6 @@ All the visuals and buttons for the Main Menu.
 
 More Menu View:
 Default constructor for the More Categories Menu.
+
+About Us View:
+All visuals and links for the About Us page.
