@@ -1,6 +1,6 @@
 # Definition of the View Elements
 
-**Main Activity View: **
+**Main Activity View:**
 Container for most other views to be displayed inside, as well as the background color and app title bar.
 
 **Maps Activity View:**
