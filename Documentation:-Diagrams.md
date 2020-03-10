@@ -1,9 +1,4 @@
 # Diagrams
-![Physical Data Flow Diagram]()
-## Logical Entity-Relationship Diagram
-![Logical Entity-Relationship Diagram]()
-## Physical Entity-Relationship Diagram
-![Physical Entity-Relationship Diagram]()
 ## UML Use Case Diagram
 ![UML Use Case Diagram]()
 ## UML Class Diagram
