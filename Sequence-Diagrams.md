@@ -1,8 +1,3 @@
-# Diagrams
-## UML Use Case Diagram
-![UML Use Case Diagram]()
-## UML Class Diagram
-![UML Class Diagram]()
 ## Sequence Diagram - About Section
 ![Sequence Diagram - About Section]()
 ## Sequence Diagram - Direction to Business
