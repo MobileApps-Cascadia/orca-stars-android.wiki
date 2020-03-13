@@ -1,6 +1,4 @@
-This sprints to-do list.
+# OrcaStars for Android
+**Protecting the Orcas is what we do** 
 
-|Priority | Product Name        | Product Description |
-|:-------:|---------------------|---------------------|
-|    1.   | In-App Database     | Add the in-app database of businesses (use mock data if no data is available). |
-|    2.   | Fixing Fragments    | Change how the fragments are connected so that they are each swapped out between the main activity, instead of being connected to each other. |
+The Orca Conservancy works to protect the Southern Resident Orcas, and make people aware of the industry-made dangers that they face: Overfishing, toxins, and vessel noise pollution. The OrcaStars program, a non-profit subgroup of the Orca Conservancy, challenges local businesses to adhere to newer, more sustainable work practices. OrcaStars wants a mobile app that will help them achieve their goal. It will allow users to access location and details about all OrcaStars approved businesses, as well as submit applications to join/nominate businesses to join the OrcaStars’ cause.  
