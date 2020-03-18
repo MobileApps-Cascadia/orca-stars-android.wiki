@@ -18,3 +18,8 @@
 * [Statement of the Business Problem](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Statement-of-the-Business-Problem)
 * [User Scenarios](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/User-Scenarios)
 * [View Elements](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/View-Element-Definitions)
+### User Testing
+* [Testing Information]((https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/)
+* [Tester A]((https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/)
+* [Tester B]((https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/)
+* [Tester C]((https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/)
