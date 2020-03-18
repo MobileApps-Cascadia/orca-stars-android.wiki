@@ -14,16 +14,6 @@ OrcaStars is a non-profit organization that wants to create a hub of businesses 
 6. Was there anything you found unclear? If so, what was it?
 7. Is there anything that you did not see, but would like to see int he future? If so, what is it?
 8. Is there anything else you would like to share with the development team?
-### User Response Template
-Name: 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
 ### App download
 [App Download for Testers](https://play.google.com/apps/testing/edu.cascadia.mobas.orcastars)
 
