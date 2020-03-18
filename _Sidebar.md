@@ -1,5 +1,5 @@
 ![OrcaStars App logo](https://github.com/MobileApps-Cascadia/orca-stars-android/blob/develop/OrcaStars/app/src/main/res/drawable/orca_stars48.png)
-## OrcaStars
+### OrcaStars
 
 ***
 
