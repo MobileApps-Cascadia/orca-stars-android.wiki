@@ -3,7 +3,7 @@
 2. Visit the Orca Conservancy's social media (through the app).
 3. View all potential categories of OrcaStar members (businesses)
 ## Tester A
-**What steps did you take to complete the tasks?**
+### What steps did you take to complete the tasks?
 
 Task one: I entered the app, opened the restaurants category, and selected a restaurant to read about. 
 
