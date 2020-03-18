@@ -1,4 +1,8 @@
-## ![OrcaStars App logo](https://github.com/MobileApps-Cascadia/orca-stars-android/blob/develop/OrcaStars/app/src/main/res/drawable/orca_stars48.png)OrcaStars
+![OrcaStars App logo](https://github.com/MobileApps-Cascadia/orca-stars-android/blob/develop/OrcaStars/app/src/main/res/drawable/orca_stars48.png)
+## OrcaStars
+
+***
+
 ### Overview
 * [Home](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki)
 * [Product Backlog](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Product-Backlog)
