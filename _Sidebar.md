@@ -19,7 +19,7 @@
 * [User Scenarios](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/User-Scenarios)
 * [View Elements](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/View-Element-Definitions)
 ### User Testing
-* [Testing Information]((https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/)
-* [Tester A]((https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/)
-* [Tester B]((https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/)
-* [Tester C]((https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/)
+* [Testing Information](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/User-Testing-Information)
+* [Tester A](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/User-Testing-Response:-Tester-A)
+* [Tester B](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/User-Testing-Response:-Tester-B)
+* [Tester C](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/User-Testing-Response:-Tester-C)
