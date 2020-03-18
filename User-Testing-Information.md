@@ -24,6 +24,6 @@ Name:
 6. 
 7. 
 8. 
-###App download
+### App download
 [App Download for Testers](https://play.google.com/apps/testing/edu.cascadia.mobas.orcastars)
 
