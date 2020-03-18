@@ -1,10 +1,10 @@
 ## OrcaStars
 ### Overview
 * [Home](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki)
-* [Architecture](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Architecture)
 * [Product Backlog](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Product-Backlog)
 * [Screenshots](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Screenshots)
 ### Diagrams
+* [Architecture](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Architecture)
 * [Data Flow Diagrams](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Diagrams:-Data-Flow)
 * [Entity-Relationship Diagrams](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Diagrams:-Entity-Relationship-Diagrams)
 * [Sequence Diagrams](https://github.com/MobileApps-Cascadia/orca-stars-android/wiki/Diagrams:-Sequence-Diagrams)
