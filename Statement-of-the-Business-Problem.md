@@ -1,9 +1,7 @@
 # OrcaStars 
 ## Project Sponsor
  Name: David Bain
-
  Department: OrcaStars
-
  Organization: Orca Conservancy
 
 ## Problem Definition:
