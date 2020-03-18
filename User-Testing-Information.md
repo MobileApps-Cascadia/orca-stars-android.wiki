@@ -1,5 +1,5 @@
 ## User Testing Information
-###Given information
+### Given information
 OrcaStars is a non-profit organization that wants to create a hub of businesses that prioritize sustainable practices that will protect our Southern Residents orcas from overfishing and pollution.
 ### Tasks
 1. Read about a place to eat.
@@ -14,7 +14,7 @@ OrcaStars is a non-profit organization that wants to create a hub of businesses 
 6. Was there anything you found unclear? If so, what was it?
 7. Is there anything that you did not see, but would like to see int he future? If so, what is it?
 8. Is there anything else you would like to share with the development team?
-###User Response Template
+### User Response Template
 Name: 
 1. 
 2. 
