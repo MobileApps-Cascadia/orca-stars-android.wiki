@@ -7,4 +7,8 @@ The app contains the following sections:
 
 * Browse business selection
 * Specific business information (Using mock data)
-* About section with links to the conservancy's social media. 
+* About section with links to the conservancy's social media.
+
+Google Play Console: https://play.google.com/apps/publish/?account=4779889647651586688#ManageReleaseTrackPlace:p=edu.cascadia.mobas.orcastars&appid=4973424503623879882&releaseTrackId=4699386024074909639 
+
+App on Google Play for testers: https://play.google.com/apps/testing/edu.cascadia.mobas.orcastars  
