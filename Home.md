@@ -12,3 +12,5 @@ The app contains the following sections:
 Google Play Console: https://play.google.com/apps/publish/?account=4779889647651586688#ManageReleaseTrackPlace:p=edu.cascadia.mobas.orcastars&appid=4973424503623879882&releaseTrackId=4699386024074909639 
 
 App on Google Play for testers: https://play.google.com/apps/testing/edu.cascadia.mobas.orcastars  
+
+Google Slides: https://docs.google.com/presentation/d/1P7_4gCV0pJRkqReodDhda_dFUsS0wTgyNOc5bKMCQh4/edit#slide=id.p
